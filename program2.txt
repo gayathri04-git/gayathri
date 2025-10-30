@@ -1,0 +1,187 @@
+$ cd /c/Users
+
+Student@HNNCE-49 MINGW64 /c/Users
+$ ls
+'All Users'@  'Default User'@   ISEgit/   Student/   desktop.ini
+ Default/      ISE/             Public/   a.txt
+
+Student@HNNCE-49 MINGW64 /c/Users
+$ cd ISEgit
+
+Student@HNNCE-49 MINGW64 /c/Users/ISEgit
+$ ls
+
+Student@HNNCE-49 MINGW64 /c/Users/ISEgit
+$ nano 1.txt
+
+Student@HNNCE-49 MINGW64 /c/Users/ISEgit
+$ git add 1.txt
+fatal: detected dubious ownership in repository at 'C:/Users'
+'C:/Users' is owned by:
+        NT AUTHORITY/SYSTEM (S-1-5-18)
+but the current user is:
+        HNNCE-49/Student (S-1-5-21-516593227-3371730020-343565205-1001)
+To add an exception for this directory, call:
+
+        git config --global --add safe.directory C:/Users
+
+Student@HNNCE-49 MINGW64 /c/Users/ISEgit
+$ cd ..
+
+Student@HNNCE-49 MINGW64 /c/Users
+$ cd ..
+
+Student@HNNCE-49 MINGW64 /c
+$ cd /Users/Student
+bash: cd: /Users/Student: No such file or directory
+
+Student@HNNCE-49 MINGW64 /c
+$ cd /c/Users/Student
+
+Student@HNNCE-49 MINGW64 ~ (master)
+$ ls
+'1hc24cs034 screenshot git'/
+ AppData/
+'Application Data'@
+ Contacts/
+ Cookies@
+ Desktop/
+ Documents/
+ Downloads/
+ Favorites/
+ ISEgit/
+ Kruthika1HC24CS034/
+ Links/
+'Local Settings'@
+ Music/
+'My Documents'@
+ MyProject1HC24CS034/
+ MyProject1HC24CS097/
+ NTUSER.DAT
+ NTUSER.DAT{7155b773-7f61-11f0-bd56-85b2480aba8c}.TxR.0.regtrans-ms
+ NTUSER.DAT{7155b773-7f61-11f0-bd56-85b2480aba8c}.TxR.1.regtrans-ms
+ NTUSER.DAT{7155b773-7f61-11f0-bd56-85b2480aba8c}.TxR.2.regtrans-ms
+ NTUSER.DAT{7155b773-7f61-11f0-bd56-85b2480aba8c}.TxR.blf
+ NTUSER.DAT{7155b774-7f61-11f0-bd56-85b2480aba8c}.TM.blf
+ NTUSER.DAT{7155b774-7f61-11f0-bd56-85b2480aba8c}.TMContainer00000000000000000001.regtrans-ms
+ NTUSER.DAT{7155b774-7f61-11f0-bd56-85b2480aba8c}.TMContainer00000000000000000002.regtrans-ms
+ NetHood@
+'New folder'/
+ OneDrive/
+ Pictures/
+ PrintHood@
+ Recent@
+'Saved Games'/
+ Searches/
+ SendTo@
+'Start Menu'@
+ Templates@
+ Videos/
+ eclipse/
+ eclipse-workspace/
+ gitlab/
+ hi.txt
+ ntuser.dat.LOG1
+ ntuser.dat.LOG2
+ ntuser.ini
+
+Student@HNNCE-49 MINGW64 ~ (master)
+$ cd ISEgit
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ ls
+1.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git add 1.txt
+warning: in the working copy of 'ISEgit/1.txt', LF will be replaced by CRLF the next time Git touches it
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git commit -m "file1"
+[master (root-commit) da9ffa9] file1
+ 1 file changed, 1 insertion(+)
+ create mode 100644 ISEgit/1.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git log
+commit da9ffa98b05d0f59c299f67fd11ecaed79f9f889 (HEAD -> master)
+Author: Kruthika <kruthikawali@gmail.com>
+Date:   Mon Oct 27 11:52:06 2025 +0530
+
+    file1
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git config --system users.name "git.lab"
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git config --system users.name 1 "tejuwini26@gmail.com"
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git branch
+* master
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git checkout -b feature-branch
+Switched to a new branch 'feature-branch'
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (feature-branch)
+$ git branch
+* feature-branch
+  master
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (feature-branch)
+$ nano 2.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (feature-branch)
+$ git add 2.txt
+warning: in the working copy of 'ISEgit/2.txt', LF will be replaced by CRLF the next time Git touches it
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (feature-branch)
+$ git commit -m "file 2"
+[feature-branch 1a37131] file 2
+ 1 file changed, 1 insertion(+)
+ create mode 100644 ISEgit/2.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (feature-branch)
+$ git log
+commit 1a37131540fc71542bdeff9c9c099c5d9e52288b (HEAD -> feature-branch)
+Author: Kruthika <kruthikawali@gmail.com>
+Date:   Mon Oct 27 12:11:49 2025 +0530
+
+    file 2
+
+commit da9ffa98b05d0f59c299f67fd11ecaed79f9f889 (master)
+Author: Kruthika <kruthikawali@gmail.com>
+Date:   Mon Oct 27 11:52:06 2025 +0530
+
+    file1
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (feature-branch)
+$ git checkout master
+Switched to branch 'master'
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git ls
+git: 'ls' is not a git command. See 'git --help'.
+
+The most similar command is
+        lfs
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ ls
+1.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ git merge feature-branch
+Updating da9ffa9..1a37131
+Fast-forward
+ ISEgit/2.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 ISEgit/2.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$ ls
+1.txt  2.txt
+
+Student@HNNCE-49 MINGW64 ~/ISEgit (master)
+$
+
